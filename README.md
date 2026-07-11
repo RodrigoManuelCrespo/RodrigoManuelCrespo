@@ -1,19 +1,16 @@
-### Hola, soy Rodrigo!
+### Hola, soy Rodrigo! 👋
 
-Desarrollador frontend web y mobile con sólidos conocimientos en UI/UX. Apasionado por crear experiencias digitales intuitivas y atractivas. Resolutivo y colaborador, comprometido con el trabajo en equipo para alcanzar resultados óptimos.
+Líder Técnico Frontend con 5 años de experiencia construyendo aplicaciones web y mobile. Actualmente lidero el equipo de frontend en **Doc24**, enfocado en calidad de código, buenas prácticas y entrega continua. Apasionado por crear experiencias digitales intuitivas y por acompañar el crecimiento técnico del equipo.
 
-## Tecnologias:
-<img align="left" alt="HTML5" width="45px" src="https://raw.githubusercontent.com/ionic-team/ionic-framework/main/.github/assets/logo.png" />
+## Tecnologías
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,angular,html,css,sass,bootstrap,redux,git,github,gitlab)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,react,angular,nextjs,nodejs,nestjs,mongodb,mysql,html,css,git,github)](https://skillicons.dev)
 
 ## Contacto 📫
- 
- Correo: cresporodrigomanuel@gmail.com 
-  
- LinkedIn: https://www.linkedin.com/in/rodrigomanuelcrespo/
 
-</details>
+- 📧 Correo: cresporodrigomanuel@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/rodrigomanuelcrespo](https://www.linkedin.com/in/rodrigomanuelcrespo/)
+- 📍 Rosario, Argentina
 
 <!---
 RodrigoManuelCrespo/RodrigoManuelCrespo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
