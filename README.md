@@ -1,6 +1,6 @@
 ### Hola, soy Rodrigo! 👋
 
-Líder Técnico Frontend con 5 años de experiencia construyendo aplicaciones web y mobile. Actualmente lidero el equipo de frontend en **Doc24**, enfocado en calidad de código, buenas prácticas y entrega continua. Apasionado por crear experiencias digitales intuitivas y por acompañar el crecimiento técnico del equipo.
+Líder Técnico Frontend con mas de 5 años de experiencia construyendo aplicaciones web y mobile. Actualmente lidero el equipo de frontend en **Doc24**, enfocado en calidad de código, buenas prácticas y entrega continua. Apasionado por crear experiencias digitales intuitivas y por acompañar el crecimiento técnico del equipo.
 
 ## Tecnologías
 
